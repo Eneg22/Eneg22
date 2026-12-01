@@ -7,6 +7,8 @@
 - 💬 Ask me about your favorite chord progression.
 - ⚡ Fun fact: YAML stands for "YAML Ain't Markup Language" (self documenting)
 
+[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)
+
 <!--
 **Eneg22/Eneg22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
