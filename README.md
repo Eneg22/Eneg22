@@ -1,4 +1,9 @@
 ## Hi there 👋
+🎓️ University of Tokyo (2023-) | KTH Royal Institute of Technology (2025-2026)
+🎧️ Auditory Neuroscience | Music Cognition | Media Production
+
+## Tech Stack
+https://camo.githubusercontent.com/6b9fbb82a7aac4b04f28400813eac786dce2ff63025c1452b3cbf9b196c69af7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f507974686f6e2d3337373641423f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465
 
 <!--
 **Eneg22/Eneg22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
