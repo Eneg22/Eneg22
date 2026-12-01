@@ -2,7 +2,8 @@
 🎓️ University of Tokyo (2023-) | KTH Royal Institute of Technology (2025-2026)
 🎧️ Auditory Neuroscience | Music Cognition | Media Production
 
-## Tech Stack
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Eneg22&show_icons=true&theme=tokyonight)
 
 
 <!--
