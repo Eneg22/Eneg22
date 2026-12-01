@@ -4,7 +4,7 @@
 🎧️ Auditory Neuroscience | Music Cognition | Media Production
 
 - 🌱 I’m currently learning basic mathematics, signal processing and optimization.
-- 💬 Ask me about your favorite chord progression.
+- 💬 Ask me about my favorite chord progression.
 - ⚡ Fun fact: YAML stands for "YAML Ain't Markup Language" (self documenting)
 
 ## Tech Stack
