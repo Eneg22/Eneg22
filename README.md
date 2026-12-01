@@ -1,5 +1,6 @@
 ## Hi there 👋
 🎓️ University of Tokyo (2023-) | KTH Royal Institute of Technology (2025-2026)
+
 🎧️ Auditory Neuroscience | Music Cognition | Media Production
 
 - 🌱 I’m currently learning basic mathematics, signal processing and optimization.
