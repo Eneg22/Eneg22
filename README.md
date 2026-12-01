@@ -2,8 +2,9 @@
 🎓️ University of Tokyo (2023-) | KTH Royal Institute of Technology (2025-2026)
 🎧️ Auditory Neuroscience | Music Cognition | Media Production
 
-## 📊 GitHub Stats
-
+- 🌱 I’m currently learning basic mathematics, signal processing and optimization.
+- 💬 Ask me about your favorite chord progression.
+- ⚡ Fun fact: YAML stands for "YAML Ain't Markup Language" (self documenting)
 
 <!--
 **Eneg22/Eneg22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
